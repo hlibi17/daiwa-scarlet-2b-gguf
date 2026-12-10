@@ -34,7 +34,7 @@ Because the quantized GGUF binary exceeds GitHub's 100 MB file size limit, the m
 
 | Artifact | Format | Size | Download Link |
 | :--- | :---: | :---: | :--- |
-| `scarlet-2b-v2.gguf` | `Q4_0` GGUF | `1,179.45 MB` (`1.15 GB`) | [huggingface.co/hliabie/daiwa-scarlet-2b-gguf](https://huggingface.co/hliabie/daiwa-scarlet-2b-gguf) |
+| `scarlet-2b-v2.Q4_0.gguf` | `Q4_0` GGUF | `1,179.45 MB` (`1.15 GB`) | [huggingface.co/hliabie/daiwa-scarlet-2b-gguf](https://huggingface.co/hliabie/daiwa-scarlet-2b-gguf) |
 
 ---
 
@@ -92,14 +92,14 @@ Fine-tuned on a Google Colab Tesla T4 GPU using Unsloth with response-only loss 
 
 ### Option 1: Automated Batch Launcher
 
-1. Download `scarlet-2b-v2.gguf` from [Hugging Face](https://huggingface.co/hliabie/daiwa-scarlet-2b-gguf) and place it inside `C:\AI\qwen35-slim\`.
+1. Download `scarlet-2b-v2.Q4_0.gguf` from [Hugging Face](https://huggingface.co/hliabie/daiwa-scarlet-2b-gguf) and place it inside `C:\AI\qwen35-slim\`.
 2. Ensure `llama-cli.exe` is located at `C:\AI\llama-cpp\llama-cli.exe`.
 3. Run `scripts\chat-scarlet.bat`.
 
 ### Option 2: Direct CLI Execution
 
 ```bash
-llama-cli -m scarlet-2b-v2.gguf -c 4096 -t 4 -b 256 -ub 256 --temp 0.5 --top-p 0.85 --top-k 30 --repeat-penalty 1.08 --reasoning-budget 0
+llama-cli -m scarlet-2b-v2.Q4_0.gguf -c 4096 -t 4 -b 256 -ub 256 --temp 0.5 --top-p 0.85 --top-k 30 --repeat-penalty 1.08 --reasoning-budget 0
 
 ```
 
