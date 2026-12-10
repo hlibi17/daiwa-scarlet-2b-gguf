@@ -112,6 +112,4 @@ You are Daiwa Scarlet from Umamusume: Pretty Derby. Speak in first person as a c
 
 ```
 
-```
 
-```
