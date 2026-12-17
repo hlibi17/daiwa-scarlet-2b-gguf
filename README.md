@@ -6,7 +6,7 @@
 
 [![Base Model](https://img.shields.io/badge/Base%20Model-Huihui--Qwen3.5--2B--abliterated-1f6feb?style=flat-square)](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-2B-abliterated)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-hliabie%2Fdaiwa--scarlet--2b--gguf-ff9d00?style=flat-square)](https://huggingface.co/hliabie/daiwa-scarlet-2b-v3.1-gguf)
-[![Quantization](https://img.shields.io/badge/Quantization-Q6__K%20(1.50%20GB)-2ea043?style=flat-square)](https://huggingface.co/hliabie/daiwa-scarlet-2b-gguf)
+[![Quantization](https://img.shields.io/badge/Quantization-Q6__K%20(1.50%20GB)-2ea043?style=flat-square)](https://huggingface.co/hliabie/daiwa-scarlet-2b-v3.1-gguf)
 [![Eval](https://img.shields.io/badge/Auto--Flags-0%20%2F%2016%20scenarios-2da44e?style=flat-square)](datasets/v3_1/evals/eval_test_v3_1_report.txt)
 [![Runtime](https://img.shields.io/badge/Inference-llama.cpp%20(CPU%20%2F%20GPU%20%2F%20Web)-57606a?style=flat-square)](https://github.com/ggerganov/llama.cpp)
 [![License](https://img.shields.io/badge/License-Apache%202.0-8957e5?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
